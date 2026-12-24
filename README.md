@@ -152,4 +152,4 @@ answer: add a `response: str` field to a Pydantic model, add a line to the syste
 prompt telling the model to answer in `response`, parse with
 `PydanticOutputParser`, and return `parsed.response` as the reply text. Small
 local models sometimes emit broken JSON, which is why this starter asks for plain
-text first.
+text first..
